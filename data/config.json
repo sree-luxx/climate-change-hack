@@ -14,7 +14,7 @@
     "synthetic_n_offset_credit_kg_co2_per_kg_n": 5.0,
     "soil_organic_carbon_gain_kg_co2_per_kg_biosolid": 0.2,
     "leaching_penalty_kg_co2_per_kg_excess_n": 10.0,
-    "application_buffer_percent": 10
+    "application_buffer_percent": 2
   },
   "environmental_thresholds": {
     "rain_lock_threshold_mm": 30.0,
